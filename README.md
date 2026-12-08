@@ -17,24 +17,24 @@
 
 | 版本 | 构建 | 大小 | 下载 | 说明 |
 |---|---|---|---|---|
-| 0.1.0 | 1 | 15.7 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.1.0-1/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.1.0-arm64-v1.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.2.0 | 2 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.2.0-2/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.2.0-arm64-v2.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.3.0 | 3 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.3.0-3/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.3.0-arm64-v3.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.4.0 | 4 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.4.0-4/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.4.0-arm64-v4.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.5.0 | 5 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.5.0-5/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.5.0-arm64-v5.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.6.0 | 6 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.6.0-6/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.6.0-arm64-v6.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.7.0 | 7 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.7.0-7/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.7.0-arm64-v7.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.8.0 | 8 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.8.0-8/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.8.0-arm64-v8.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.9.0 | 9 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.9.0-9/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.9.0-arm64-v9.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.10.0 | 10 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.10.0-10/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.10.0-arm64-v10.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.10.1 | 11 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.10.1-11/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.10.1-arm64-v11.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.11.0 | 12 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.11.0-12/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.11.0-arm64-v12.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.11.1 | 13 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.11.1-13/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.11.1-arm64-v13.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.12.0 | 14 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.12.0-14/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.12.0-arm64-v14.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.13.0 | 15 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.13.0-15/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.13.0-arm64-v15.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.14.0 | 16 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.14.0-16/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.14.0-arm64-v16.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.15.0 | 17 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.15.0-17/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.15.0-arm64-v17.apk) | 旧名「日程清单」时代的历史构建 |
-| 0.15.1 | 18 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.15.1-18/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.15.1-arm64-v18.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.1.0 | 1 | 15.7 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.1.0-1/Fanta-memo-0.1.0-arm64-v1.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.2.0 | 2 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.2.0-2/Fanta-memo-0.2.0-arm64-v2.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.3.0 | 3 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.3.0-3/Fanta-memo-0.3.0-arm64-v3.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.4.0 | 4 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.4.0-4/Fanta-memo-0.4.0-arm64-v4.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.5.0 | 5 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.5.0-5/Fanta-memo-0.5.0-arm64-v5.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.6.0 | 6 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.6.0-6/Fanta-memo-0.6.0-arm64-v6.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.7.0 | 7 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.7.0-7/Fanta-memo-0.7.0-arm64-v7.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.8.0 | 8 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.8.0-8/Fanta-memo-0.8.0-arm64-v8.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.9.0 | 9 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.9.0-9/Fanta-memo-0.9.0-arm64-v9.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.10.0 | 10 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.10.0-10/Fanta-memo-0.10.0-arm64-v10.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.10.1 | 11 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.10.1-11/Fanta-memo-0.10.1-arm64-v11.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.11.0 | 12 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.11.0-12/Fanta-memo-0.11.0-arm64-v12.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.11.1 | 13 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.11.1-13/Fanta-memo-0.11.1-arm64-v13.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.12.0 | 14 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.12.0-14/Fanta-memo-0.12.0-arm64-v14.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.13.0 | 15 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.13.0-15/Fanta-memo-0.13.0-arm64-v15.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.14.0 | 16 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.14.0-16/Fanta-memo-0.14.0-arm64-v16.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.15.0 | 17 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.15.0-17/Fanta-memo-0.15.0-arm64-v17.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.15.1 | 18 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.15.1-18/Fanta-memo-0.15.1-arm64-v18.apk) | 旧名「日程清单」时代的历史构建 |
 | 0.17.9 | 37 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.17.9-37/app-release-0.17.9.apk) | 删「今」按钮、头部重排、字体加大 |
 | 0.17.10 | 38 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.17.10-38/app-release-0.17.10.apk) | 头部压缩到竞品尺寸 91px |
 | 0.17.11 | 39 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.17.11-39/app-release-0.17.11.apk) | 头部中心对齐（边缘对齐修复） |
