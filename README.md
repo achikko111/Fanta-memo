@@ -1,0 +1,61 @@
+# Fanta memo
+
+备忘与清单，含桌面小部件、每日提醒与完成音效。Android，arm64。
+
+**当前版本：1.18.9（build 53）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.9-53/Fanta-memo-1.18.9%2B53.apk)
+
+## 安装说明
+
+- 全部为 arm64 单架构 Android 安装包，下载后用文件管理器打开安装。
+- 若提示「禁止安装未知来源应用」，请在系统设置中允许文件管理器安装权限。
+- 全部版本签名一致（SHA-1 `cc536f3e22f2ae1baea1d605b3b30d45a58ed80f`），可直接覆盖安装，不必先卸载。
+- 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
+
+## 全部版本（34 个）
+
+按构建号升序排列，旧版本永久保留，不覆盖、不删除。
+
+| 版本 | 构建 | 大小 | 下载 | 说明 |
+|---|---|---|---|---|
+| 0.1.0 | 1 | 15.7 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.1.0-1/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.1.0-arm64-v1.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.2.0 | 2 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.2.0-2/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.2.0-arm64-v2.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.3.0 | 3 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.3.0-3/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.3.0-arm64-v3.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.4.0 | 4 | 15.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.4.0-4/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.4.0-arm64-v4.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.5.0 | 5 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.5.0-5/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.5.0-arm64-v5.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.6.0 | 6 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.6.0-6/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.6.0-arm64-v6.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.7.0 | 7 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.7.0-7/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.7.0-arm64-v7.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.8.0 | 8 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.8.0-8/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.8.0-arm64-v8.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.9.0 | 9 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.9.0-9/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.9.0-arm64-v9.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.10.0 | 10 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.10.0-10/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.10.0-arm64-v10.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.10.1 | 11 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.10.1-11/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.10.1-arm64-v11.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.11.0 | 12 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.11.0-12/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.11.0-arm64-v12.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.11.1 | 13 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.11.1-13/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.11.1-arm64-v13.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.12.0 | 14 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.12.0-14/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.12.0-arm64-v14.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.13.0 | 15 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.13.0-15/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.13.0-arm64-v15.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.14.0 | 16 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.14.0-16/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.14.0-arm64-v16.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.15.0 | 17 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.15.0-17/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.15.0-arm64-v17.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.15.1 | 18 | 16.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.15.1-18/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-0.15.1-arm64-v18.apk) | 旧名「日程清单」时代的历史构建 |
+| 0.17.9 | 37 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.17.9-37/app-release-0.17.9.apk) | 删「今」按钮、头部重排、字体加大 |
+| 0.17.10 | 38 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.17.10-38/app-release-0.17.10.apk) | 头部压缩到竞品尺寸 91px |
+| 0.17.11 | 39 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.17.11-39/app-release-0.17.11.apk) | 头部中心对齐（边缘对齐修复） |
+| 0.17.12 | 40 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v0.17.12-40/app-release-0.17.12.apk) | 翻月箭头改黑色实心三角 |
+| 1.17.12 | 41 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.17.12-41/app-release-1.17.12.apk) | 改名 Fanta memo 并换图标 |
+| 1.17.13 | 42 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.17.13-42/app-release-1.17.13.apk) | 备份加固：体积护栏、落地压缩、失败清残留 |
+| 1.18.0 | 44 | 46.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.0-44/Fanta-memo-1.18.0%2B44.apk) | 隐藏已完成事项 + 小部件设置页 |
+| 1.18.1 | 45 | 46.4 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.1-45/Fanta-memo-1.18.1%2B45.apk) | 冷启动闪屏图标方角修复，补自适应图标 |
+| 1.18.2 | 46 | 46.4 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.2-46/Fanta-memo-1.18.2%2B46.apk) | 小部件设置改走 SheetOverlay 悬浮层 |
+| 1.18.3 | 47 | 46.4 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.3-47/Fanta-memo-1.18.3%2B47.apk) | 设置卡点空白处无法关闭修复（ACTION_OUTSIDE 消费） |
+| 1.18.4 | 48 | 46.4 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.4-48/Fanta-memo-1.18.4%2B48.apk) | 新增「隐藏每天习惯」开关；每格日程条数扩容至 4 条 |
+| 1.18.5 | 49 | 46.7 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.5-49/Fanta-memo-1.18.5%2B49.apk) | 月历与小组件对齐，习惯按天色条展示；编辑页照片预览 |
+| 1.18.6 | 50 | 46.7 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.6-50/Fanta-memo-1.18.6%2B50.apk) | 照片预览移入可滚动区；取消日期旁习惯小圆点 |
+| 1.18.7 | 51 | 46.7 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.7-51/Fanta-memo-1.18.7%2B51.apk) | 每格条数容量按 ColorOS 真机校准（150/320/410dp 阈值） |
+| 1.18.8 | 52 | 46.7 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.8-52/Fanta-memo-1.18.8%2B52.apk) | 每日提醒（精确闹钟 + 高优先级常驻通知）与完成音效 |
+| 1.18.9 **当前** | 53 | 16.3 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.18.9-53/Fanta-memo-1.18.9%2B53.apk) | 当前版本 |
+
+## 校验值
+
+完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
+
+```
+3a7f7b5f61ce45a9ea8838e2a2f0df3a9ad09d870a33fb6d89bcca295b31e2ed  Fanta-memo-1.18.9+53.apk
+```
