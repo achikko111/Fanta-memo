@@ -2,16 +2,16 @@
 
 备忘与清单，含桌面小部件、每日提醒与完成音效。Android，arm64。
 
-**当前版本：1.22.3（build 60）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.3-60/Fanta-memo-1.22.3%2B60.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
+**当前版本：1.22.4（build 61）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.4-61/Fanta-memo-1.22.4%2B61.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
 
 ## 安装说明
 
 - 全部为 arm64 单架构 Android 安装包，下载后用文件管理器打开安装。
 - 若提示「禁止安装未知来源应用」，请在系统设置中允许文件管理器安装权限。
-- 构建 53–60 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 60。
+- 构建 53–61 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 61。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（41 个）
+## 全部版本（42 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -57,12 +57,13 @@
 | 1.22.0 | 57 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.0-57/Fanta-memo-1.22.0%2B57.apk) | 云同步改用 Supabase：邮箱登录、跨设备按 uuid 合并、删除墓碑（内置地址少两个字符，装机连不上） |
 | 1.22.1 | 58 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.1-58/Fanta-memo-1.22.1%2B58.apk) | 修正项目地址（20 位 ref）、连接保存前校验、错误提示中文化 |
 | 1.22.2 | 59 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.2-59/Fanta-memo-1.22.2%2B59.apk) | 旧地址自愈、修复同步浮窗黄色双下划线 |
-| 1.22.3 **当前** | 60 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.3-60/Fanta-memo-1.22.3%2B60.apk) | 修同步写库崩溃（UPDATE 里 `SET id = NULL` 导致 SQLITE_MISMATCH） |
+| 1.22.3 | 60 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.3-60/Fanta-memo-1.22.3%2B60.apk) | 修同步写库崩溃（UPDATE 里 `SET id = NULL` 导致 SQLITE_MISMATCH） |
+| 1.22.4 **当前** | 61 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.4-61/Fanta-memo-1.22.4%2B61.apk) | 同步结果文案改为「日程（含四象限显示）+ 独立清单」，避免计数口径误读 |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-5f4c60398a5209f3e51184e1ccb1e9b63dbe68ed05b008fbb16baefc8d2937e5  Fanta-memo-1.22.3+60.apk
+be2b9e90c86d696cbe4099580fad362b8b04233c2e39f4a5f5f0e84029dd31b7  Fanta-memo-1.22.4+61.apk
 ```
