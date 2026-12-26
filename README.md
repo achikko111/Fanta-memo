@@ -2,16 +2,16 @@
 
 备忘与清单，含桌面小部件、每日提醒与完成音效。Android，arm64。
 
-**当前版本：1.30.0（build 65）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.0-65/Fanta-memo-1.30.0%2B65.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
+**当前版本：1.30.1（build 66）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.1-66/Fanta-memo-1.30.1%2B66.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
 
 ## 安装说明
 
 - 全部为 arm64 单架构 Android 安装包，下载后用文件管理器打开安装。
 - 若提示「禁止安装未知来源应用」，请在系统设置中允许文件管理器安装权限。
-- 构建 53–65 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 65。
+- 构建 53–66 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 66。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（43 个）
+## 全部版本（44 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -59,12 +59,13 @@
 | 1.22.2 | 59 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.2-59/Fanta-memo-1.22.2%2B59.apk) | 旧地址自愈、修复同步浮窗黄色双下划线 |
 | 1.22.3 | 60 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.3-60/Fanta-memo-1.22.3%2B60.apk) | 修同步写库崩溃（UPDATE 里 `SET id = NULL` 导致 SQLITE_MISMATCH） |
 | 1.22.4 | 61 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.4-61/Fanta-memo-1.22.4%2B61.apk) | 同步结果文案改为「日程（含四象限显示）+ 独立清单」，避免计数口径误读 |
-| 1.30.0 **当前** | 65 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.0-65/Fanta-memo-1.30.0%2B65.apk) | 月历小部件日程条改四象限实色底（黑字）；并入 1.23.0–1.25.0：四象限清单小部件、清单与日程独立、未完成优先、清单小部件圆角实色与悬浮添加 |
+| 1.30.0 | 65 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.0-65/Fanta-memo-1.30.0%2B65.apk) | 月历小部件日程条改四象限实色底（黑字）；并入 1.23.0–1.25.0：四象限清单小部件、清单与日程独立、未完成优先、清单小部件圆角实色与悬浮添加 |
+| 1.30.1 **当前** | 66 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.1-66/Fanta-memo-1.30.1%2B66.apk) | 月历小部件四象限实色底改白字（与清单小部件一致），第五色灰底仍为近黑字 |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-9f855ddf57e590300ca29188bd6ee39b36120fcb4da82b0a52d24afa26c98ce8  Fanta-memo-1.30.0+65.apk
+6f00c28e0081daf1ee11457899dea43c2596450f79a8e3af32c3ebffd2354ef6  Fanta-memo-1.30.1+66.apk
 ```
