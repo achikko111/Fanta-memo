@@ -2,16 +2,16 @@
 
 备忘与清单，含桌面小部件、每日提醒与完成音效。Android，arm64。
 
-**当前版本：1.31.0（build 67）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.31.0-67/Fanta-memo-1.31.0%2B67.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
+**当前版本：1.31.1（build 68）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.31.1-68/Fanta-memo-1.31.1%2B68.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
 
 ## 安装说明
 
 - 全部为 arm64 单架构 Android 安装包，下载后用文件管理器打开安装。
 - 若提示「禁止安装未知来源应用」，请在系统设置中允许文件管理器安装权限。
-- 构建 53–67 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 67。
+- 构建 53–68 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 68。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（45 个）
+## 全部版本（46 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -61,12 +61,13 @@
 | 1.22.4 | 61 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.22.4-61/Fanta-memo-1.22.4%2B61.apk) | 同步结果文案改为「日程（含四象限显示）+ 独立清单」，避免计数口径误读 |
 | 1.30.0 | 65 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.0-65/Fanta-memo-1.30.0%2B65.apk) | 月历小部件日程条改四象限实色底（黑字）；并入 1.23.0–1.25.0：四象限清单小部件、清单与日程独立、未完成优先、清单小部件圆角实色与悬浮添加 |
 | 1.30.1 | 66 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.1-66/Fanta-memo-1.30.1%2B66.apk) | 月历小部件四象限实色底改白字（与清单小部件一致），第五色灰底仍为近黑字 |
-| 1.31.0 **当前** | 67 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.31.0-67/Fanta-memo-1.31.0%2B67.apk) | 悬浮窗点暗底直接退出（不再穿透桌面）；日卡日程按紧急程度红>橙>蓝>绿>灰排序 |
+| 1.31.0 | 67 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.31.0-67/Fanta-memo-1.31.0%2B67.apk) | 悬浮窗点暗底直接退出（不再穿透桌面）；日卡日程按紧急程度红>橙>蓝>绿>灰排序 |
+| 1.31.1 **当前** | 68 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.31.1-68/Fanta-memo-1.31.1%2B68.apk) | 月历小部件与应用内月历每天的日程按紧急程度红>橙>蓝>绿>灰排序 |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-780f55db0d60444fa1c25bb867581aaa8d8f144cc90e672b22656bd185894070  Fanta-memo-1.31.0+67.apk
+7f9a6b656f248d6a8fab50d4c5e80f1a777547294e8540b9eacb237958795d3a  Fanta-memo-1.31.1+68.apk
 ```
