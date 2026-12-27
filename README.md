@@ -2,16 +2,16 @@
 
 备忘与清单，含桌面小部件、每日提醒与完成音效。Android，arm64。
 
-**当前版本：1.32.0（build 69）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.32.0-69/Fanta-memo-1.32.0%2B69.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
+**当前版本：1.33.0（build 70）** ・ [下载 APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.33.0-70/Fanta-memo-1.33.0%2B70.apk) ・ [Fantas design 下载站](https://achikko111.github.io/#catalog)
 
 ## 安装说明
 
 - 全部为 arm64 单架构 Android 安装包，下载后用文件管理器打开安装。
 - 若提示「禁止安装未知来源应用」，请在系统设置中允许文件管理器安装权限。
-- 构建 53–69 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 69。
+- 构建 53–70 的安装包使用相同签名（证书 SHA-1 `4d34033f2d567f449f67a480a5a7e66ab5ccc0bb`），可从构建 53 起直接覆盖升级到构建 70。
 - 每个 Release 内附 `SHA256SUMS.txt`，可 `sha256sum -c` 校验完整性。
 
-## 全部版本（47 个）
+## 全部版本（48 个）
 
 按构建号升序排列，旧版本永久保留，不覆盖、不删除。
 
@@ -63,12 +63,13 @@
 | 1.30.1 | 66 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.30.1-66/Fanta-memo-1.30.1%2B66.apk) | 月历小部件四象限实色底改白字（与清单小部件一致），第五色灰底仍为近黑字 |
 | 1.31.0 | 67 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.31.0-67/Fanta-memo-1.31.0%2B67.apk) | 悬浮窗点暗底直接退出（不再穿透桌面）；日卡日程按紧急程度红>橙>蓝>绿>灰排序 |
 | 1.31.1 | 68 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.31.1-68/Fanta-memo-1.31.1%2B68.apk) | 月历小部件与应用内月历每天的日程按紧急程度红>橙>蓝>绿>灰排序 |
-| 1.32.0 **当前** | 69 | 17.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.32.0-69/Fanta-memo-1.32.0%2B69.apk) | 自动云同步（Supabase Realtime 订阅 + 60 秒兜底轮询，本地改动约 3 秒上传，云同步不同步照片）+ 同步页自动同步开关 |
+| 1.32.0 | 69 | 17.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.32.0-69/Fanta-memo-1.32.0%2B69.apk) | 自动云同步（Supabase Realtime 订阅 + 60 秒兜底轮询，本地改动约 3 秒上传，云同步不同步照片）+ 同步页自动同步开关 |
+| 1.33.0 **当前** | 70 | 17.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.33.0-70/Fanta-memo-1.33.0%2B70.apk) | 云端保留最近 5 个版本（数据库触发器自动归档，每次上传覆盖最旧版本；升级后需在 Supabase SQL Editor 重跑 `supabase_setup.sql`） |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-f5375442d343404d77a324c7672eefe770213ab286d834c484ad6baac447bfc4  Fanta-memo-1.32.0+69.apk
+71ca66ee96a16b3915ba22f6dfc557c56a728257af3112886a8a1da726c1ab75  Fanta-memo-1.33.0+70.apk
 ```
