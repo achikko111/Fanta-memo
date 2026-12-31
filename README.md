@@ -66,12 +66,12 @@
 | 1.32.0 | 69 | 17.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.32.0-69/Fanta-memo-1.32.0%2B69.apk) | 自动云同步（Supabase Realtime 订阅 + 60 秒兜底轮询，本地改动约 3 秒上传，云同步不同步照片）+ 同步页自动同步开关 |
 | 1.33.0 | 70 | 17.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.33.0-70/Fanta-memo-1.33.0%2B70.apk) | 云端保留最近 5 个版本（数据库触发器自动归档，每次上传覆盖最旧版本；升级后需在 Supabase SQL Editor 重跑 `supabase_setup.sql`） |
 | 1.34.0 | 71 | 17.0 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.34.0-71/Fanta-memo-1.34.0%2B71.apk) | 清单小部件每个分区可显示条目由 3 条增加到 4 条，底部灰色提示逻辑与字号不变 |
-| 1.35.0 **当前** | 72 | 16.9 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.35.0-72/Fanta-memo-1.35.0%2B72.apk) | 应用图标换成小猪铅笔插画（底色 #FF462E） |
+| 1.35.0 **当前** | 72 | 16.8 MB | [APK](https://github.com/achikko111/Fanta-memo/releases/download/v1.35.0-72/Fanta-memo-1.35.0%2B72.apk) | 应用图标换成小猪铅笔插画（底色 #FF462E，主体居中） |
 
 ## 校验值
 
 完整 SHA-256 见各 Release 内的 `SHA256SUMS.txt`。当前版本：
 
 ```
-145fa5b65cbb3bfec700807419e81d2e98ea539afe33ea945a97e41ef1b11eff  Fanta-memo-1.35.0+72.apk
+6ebc0851fb51f226fb17ce56b58e811a5b8154bbda18da43a928d27f29bde054  Fanta-memo-1.35.0+72.apk
 ```
